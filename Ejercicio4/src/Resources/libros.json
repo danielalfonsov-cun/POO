@@ -1,0 +1,79 @@
+[
+  {
+    "tipo": "fisico",
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "ISBN": "11-11",
+    "ubicacion": "Piso 2 Sala A - Estante 5C"
+  },
+  {
+    "tipo": "fisico",
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "ISBN": "22-22",
+    "ubicacion": "Piso 1 Sala B - Estante 1A"
+  },
+  {
+    "tipo": "fisico",
+    "titulo": "La Odisea",
+    "autor": "Homero",
+    "ISBN": "33-33",
+    "ubicacion": "Piso 3 Sala F - Estante 7D"
+  },
+  {
+    "tipo": "fisico",
+    "titulo": "El Principito",
+    "autor": "Antoine de Saint-Exupéry",
+    "ISBN": "44-44",
+    "ubicacion": "Piso 1 Sala C - Estante 4B"
+  },
+  {
+    "tipo": "fisico",
+    "titulo": "Crimen y castigo",
+    "autor": "Fiódor Dostoyevski",
+    "ISBN": "55-55",
+    "ubicacion": "Piso 4 Sala H - Estante 3A"
+  },
+  {
+    "tipo": "fisico",
+    "titulo": "Fahrenheit 451",
+    "autor": "Ray Bradbury",
+    "ISBN": "66-66",
+    "ubicacion": "Piso 2 Sala D - Estante 6C"
+  },
+  {
+    "tipo": "digital",
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "ISBN": "77-77",
+    "link": "https://librosdigitales.com/1984"
+  },
+  {
+    "tipo": "digital",
+    "titulo": "Matar a un ruiseñor",
+    "autor": "Harper Lee",
+    "ISBN": "88-88",
+    "link": "https://bibliotecaonline.net/matar-ruisenor"
+  },
+  {
+    "tipo": "digital",
+    "titulo": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "ISBN": "99-99",
+    "link": "https://ebooks.org/sombra-del-viento"
+  },
+  {
+    "tipo": "digital",
+    "titulo": "El nombre de la rosa",
+    "autor": "Umberto Eco",
+    "ISBN": "10-10",
+    "link": "https://lecturasvirtuales.com/nombre-rosa"
+  },
+  {
+    "tipo": "digital",
+    "titulo": "Los juegos del hambre",
+    "autor": "Suzanne Collins",
+    "ISBN": "20-20",
+    "link": "https://ebooksgratis.org/juegos-hambre"
+  }
+]
